@@ -31,20 +31,40 @@ void is_palindrome() {
     (void)palindrome;
 }
 
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
 extern "C" int prime_summit();
-extern "C" void placid_kite();
-extern "C" void bright_thicket();
-extern "C" void brisk_compass();
-extern "C" void calm_compass();
+extern "C" void placid_beacon();
+extern "C" void quiet_spruce();
+extern "C" void misty_thorn();
+extern "C" void subtle_fjord();
 
 int main() {
     swap_values();
     bit_flip();
     max_of_two();
     is_palindrome();
-    placid_kite();
-    bright_thicket();
-    brisk_compass();
-    calm_compass();
+    sum_odds();
+    vector_reverse();
+    placid_beacon();
+    quiet_spruce();
+    misty_thorn();
+    subtle_fjord();
     return prime_summit();
 }
