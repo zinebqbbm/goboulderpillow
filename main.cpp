@@ -65,9 +65,31 @@ void integer_sqrt() {
     (void)root;
 }
 
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
 extern "C" int prime_summit();
-extern "C" void clever_meadow();
-extern "C" void subtle_maple();
+extern "C" void ivory_willow();
+extern "C" void prime_willow();
+extern "C" void brisk_delta();
 
 int main() {
     swap_values();
@@ -78,7 +100,10 @@ int main() {
     vector_reverse();
     gcd_triple();
     integer_sqrt();
-    clever_meadow();
-    subtle_maple();
+    geometric_sum();
+    text_contains();
+    ivory_willow();
+    prime_willow();
+    brisk_delta();
     return prime_summit();
 }
