@@ -49,11 +49,25 @@ void vector_reverse() {
     (void)rev;
 }
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
 extern "C" int prime_summit();
-extern "C" void placid_beacon();
-extern "C" void quiet_spruce();
-extern "C" void misty_thorn();
-extern "C" void subtle_fjord();
+extern "C" void clever_meadow();
+extern "C" void subtle_maple();
 
 int main() {
     swap_values();
@@ -62,9 +76,9 @@ int main() {
     is_palindrome();
     sum_odds();
     vector_reverse();
-    placid_beacon();
-    quiet_spruce();
-    misty_thorn();
-    subtle_fjord();
+    gcd_triple();
+    integer_sqrt();
+    clever_meadow();
+    subtle_maple();
     return prime_summit();
 }
